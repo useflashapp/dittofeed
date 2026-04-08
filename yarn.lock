@@ -5658,6 +5658,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@lukeed/ms@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "@lukeed/ms@npm:2.0.2"
+  checksum: 10/6ae47ed3ebc857ffc0283cfe46129947209c770d0974eb86626138b6c194a760d08863ec593ec75a645aec133b3237b37af500739b030293e4d9a81130f4e2ae
+  languageName: node
+  linkType: hard
+
 "@mailchimp/mailchimp_transactional@npm:^1.0.59":
   version: 1.0.59
   resolution: "@mailchimp/mailchimp_transactional@npm:1.0.59"
@@ -14637,7 +14644,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.27.5"
     eslint-plugin-prettier: "npm:^5.1.3"
     eslint-plugin-simple-import-sort: "npm:^10.0.0"
-    fast-jwt: "npm:^2.2.2"
+    fast-jwt: "npm:^6.2.0"
     fastify: "npm:4.23.2"
     fastify-plugin: "npm:^4.5.0"
     fastify-raw-body: "npm:4.2.0"
@@ -15249,7 +15256,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:^4.6.0"
     eslint-plugin-simple-import-sort: "npm:^10.0.0"
     fast-deep-equal: "npm:^3.1.3"
-    fast-jwt: "npm:^2.2.2"
+    fast-jwt: "npm:^6.2.0"
     fastify: "npm:4.23.2"
     firebase-admin: "npm:^11.9.0"
     gaxios: "npm:^6.7.1"
@@ -19522,14 +19529,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-jwt@npm:^2.2.2":
-  version: 2.2.2
-  resolution: "fast-jwt@npm:2.2.2"
+"fast-jwt@npm:^6.2.0":
+  version: 6.2.0
+  resolution: "fast-jwt@npm:6.2.0"
   dependencies:
+    "@lukeed/ms": "npm:^2.0.2"
     asn1.js: "npm:^5.4.1"
     ecdsa-sig-formatter: "npm:^1.0.11"
-    mnemonist: "npm:^0.39.5"
-  checksum: 10/9747851cd5fe08cecb301b10cd8aa1026362c7acdea00d07245900c7778391bc84bc253cdec3b2e8ae647c7d3898184b9453891d1a3a7c12fadf0c7b528b26a9
+    mnemonist: "npm:^0.40.0"
+  checksum: 10/ab02568edcc943bb6da152648c52f44ae5394fc99bcd8ba035e4d753160f41e290455399de26fa48598d6f73702dc4b21d3832195dd7731fe15a479260d24029
   languageName: node
   linkType: hard
 
@@ -25420,12 +25428,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mnemonist@npm:0.39.5, mnemonist@npm:^0.39.5":
+"mnemonist@npm:0.39.5":
   version: 0.39.5
   resolution: "mnemonist@npm:0.39.5"
   dependencies:
     obliterator: "npm:^2.0.1"
   checksum: 10/cd0506a1e8adfba746aafdfa748171b8f3a24567c5bb29a3396e6aad8b4fa9968ab37c1ec17b169ec5fbb9205af4f7aab801b35e858a0151cc5516566d2e113a
+  languageName: node
+  linkType: hard
+
+"mnemonist@npm:^0.40.0":
+  version: 0.40.3
+  resolution: "mnemonist@npm:0.40.3"
+  dependencies:
+    obliterator: "npm:^2.0.4"
+  checksum: 10/7f020f84a21929049ff0bdd75066e03da260253e66311fda6c25dc42b1064678d232d72464546b336a616fd3f9554c28f6942d069c2456d8edfb54f07c77d9b6
   languageName: node
   linkType: hard
 
@@ -26044,6 +26061,13 @@ __metadata:
   version: 2.0.4
   resolution: "obliterator@npm:2.0.4"
   checksum: 10/5a49ce3736aa9c8ae536e14e556e347b225c71215d3d3e0b191da0386284a804b9e22c09780645f2cea3981d4cecefaa394f59f4ffd6167fe6c2f2401777e1ae
+  languageName: node
+  linkType: hard
+
+"obliterator@npm:^2.0.4":
+  version: 2.0.5
+  resolution: "obliterator@npm:2.0.5"
+  checksum: 10/3f10254a97bc30702ed9cef19cd338efb5859e3f653d619265086d62f0af86b8894c67faf57e69deb3de18d52c1c08c5f9c753a4125762dbe148478c5560c59e
   languageName: node
   linkType: hard
 
