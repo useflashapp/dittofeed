@@ -54,7 +54,7 @@
     "svix": "^1.15.0",
     "twilio": "^4.22.0",
     "utility-types": "^3.10.0",
-    "uuid": "^9.0.0",
+    "uuid": "^14.0.0",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
